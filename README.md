@@ -172,6 +172,7 @@ A curated list of cyber security resources and tools.
 * [SafetyCard](https://github.com/safetycard/safetycard) - Safety-check MCP servers and AI agents against the OWASP agentic Top 10, and get the safest setup to run them. Open-source plugin for Claude Code and Codex.
 * [CybeDefend](https://github.com/CybeDefend/cybedefend) - Open-source security audit run from a coding agent: Opengrep, Trivy, Gitleaks and zizmor first, then the agent hunts business logic and access-rights flaws and proves each one with an exploit written as a test. Self-hosted dashboard, AGPL-3.0.
 * [HOG3 Security](https://hog3.com/) - Continuous autonomous AI pentesting for applications, APIs, and infrastructure.
+* [MCP Config Guard](https://github.com/CraftCamp1/mcp-config-guard) - Zero-dependency MIT security and reliability linter CLI, GitHub Action (SARIF 2.1.0), and VS Code/Cursor extension auditing MCP client configs and AI agent rules against 16 rules with safe `--fix` remediation.
 
 ## Secure web application tools
 
