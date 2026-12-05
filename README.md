@@ -173,6 +173,7 @@ A curated list of cyber security resources and tools.
 * [CybeDefend](https://github.com/CybeDefend/cybedefend) - Open-source security audit run from a coding agent: Opengrep, Trivy, Gitleaks and zizmor first, then the agent hunts business logic and access-rights flaws and proves each one with an exploit written as a test. Self-hosted dashboard, AGPL-3.0.
 * [HOG3 Security](https://hog3.com/) - Continuous autonomous AI pentesting for applications, APIs, and infrastructure.
 * [MCP Config Guard](https://github.com/CraftCamp1/mcp-config-guard) - Zero-dependency MIT security and reliability linter CLI, GitHub Action (SARIF 2.1.0), and VS Code/Cursor extension auditing MCP client configs and AI agent rules against 16 rules with safe `--fix` remediation.
+* [Saqr](https://usesaqr.com/) - Hosted AI security testing for live web apps, including apps built with Lovable, Bolt, Cursor or Replit. AI agents run a penetration test of the running app from the outside in a real browser, only after the owner shows the app is theirs, and each finding comes with the real request and response as proof plus a fix prompt for the coding tool. Commercial, with a free first check.
 
 ## Secure web application tools
 
@@ -194,6 +195,8 @@ A curated list of cyber security resources and tools.
 * [Madsalt Supabase Checker](https://madsalt.tech/tools/supabase-security-check/) - Free read-only scan of a Supabase project: 46 checks on RLS, grants, functions, auth and storage settings, with fix SQL for each finding; never reads table rows.
 * [OmniForge VibeShield](https://shipbastion.com/) - Free read-only web and AI app security scanner (116+ checks across TLS 443, CNAME takeover, 24 JS bundles for 52 secret patterns, 28 sensitive endpoint probes, Supabase RLS and Firebase rules, and CSP/header grading); no sign-up required, with optional paid remediation packs and an MIT CLI/MCP companion.
 * [PDF Redaction Leak Checker](https://lukaslabs.top/tools/pdf-redaction-checker) - Free, MIT-licensed in-browser PDF redaction auditor (with a zero-dependency Python CLI companion) that checks redacted PDFs locally for hidden text layers, hex/UTF-16BE `FlateDecode` stream leaks, unscrubbed XMP/Info metadata, and prior `%%EOF` incremental revisions; no file upload or sign-up required.
+
+* [Contentum Check](https://github.com/techfunder/contentum-check) - Free, MIT-licensed passive check of one domain (TLS, security headers, SPF, DMARC, MTA-STS, CAA, security.txt) with plain-English fixes; CLI, GitHub Action and MCP server, no dependencies.
 
 ## Supply chain and dependency security
 
