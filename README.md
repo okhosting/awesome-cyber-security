@@ -194,6 +194,8 @@ A curated list of cyber security resources and tools.
 * [OmniForge VibeShield](https://shipbastion.com/) - Free read-only web and AI app security scanner (116+ checks across TLS 443, CNAME takeover, 24 JS bundles for 52 secret patterns, 28 sensitive endpoint probes, Supabase RLS and Firebase rules, and CSP/header grading); no sign-up required, with optional paid remediation packs and an MIT CLI/MCP companion.
 * [PDF Redaction Leak Checker](https://lukaslabs.top/tools/pdf-redaction-checker) - Free, MIT-licensed in-browser PDF redaction auditor (with a zero-dependency Python CLI companion) that checks redacted PDFs locally for hidden text layers, hex/UTF-16BE `FlateDecode` stream leaks, unscrubbed XMP/Info metadata, and prior `%%EOF` incremental revisions; no file upload or sign-up required.
 
+* [Contentum Check](https://github.com/techfunder/contentum-check) - Free, MIT-licensed passive check of one domain (TLS, security headers, SPF, DMARC, MTA-STS, CAA, security.txt) with plain-English fixes; CLI, GitHub Action and MCP server, no dependencies.
+
 ## Supply chain and dependency security
 
 * [OSV-Scanner](https://github.com/google/osv-scanner) - Scans lockfiles, SBOMs and container images against the OSV.dev vulnerability database.
