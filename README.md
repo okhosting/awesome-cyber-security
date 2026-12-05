@@ -197,6 +197,8 @@ A curated list of cyber security resources and tools.
 * [PDF Redaction Leak Checker](https://lukaslabs.top/tools/pdf-redaction-checker) - Free, MIT-licensed in-browser PDF redaction auditor (with a zero-dependency Python CLI companion) that checks redacted PDFs locally for hidden text layers, hex/UTF-16BE `FlateDecode` stream leaks, unscrubbed XMP/Info metadata, and prior `%%EOF` incremental revisions; no file upload or sign-up required.
 
 * [Contentum Check](https://github.com/techfunder/contentum-check) - Free, MIT-licensed passive check of one domain (TLS, security headers, SPF, DMARC, MTA-STS, CAA, security.txt) with plain-English fixes; CLI, GitHub Action and MCP server, no dependencies.
+* [AuthGate Core](https://github.com/oppo2357/authgate-core) - Zero-dependency TypeScript OAuth 2.1 S256 PKCE and RFC 9449 DPoP proof verifier core with replay-resistant `jti` binding and an interactive [browser attack simulator](https://oppo2357.github.io/neon-forge-arcade/authgate/?ref=okhosting-cybersec). MIT.
+
 
 ## Supply chain and dependency security
 
