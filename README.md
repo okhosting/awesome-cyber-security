@@ -199,6 +199,8 @@ A curated list of cyber security resources and tools.
 
 * [Contentum Check](https://github.com/techfunder/contentum-check) - Free, MIT-licensed passive check of one domain (TLS, security headers, SPF, DMARC, MTA-STS, CAA, security.txt) with plain-English fixes; CLI, GitHub Action and MCP server, no dependencies.
 
+* [BrowserBox](https://browserbox.io/go/int-okhosting-cyber-security?to=evaluate) - Commercial self-hosted remote browser isolation (RBI) for inspecting untrusted web links and giving contractors policy-controlled access to internal web apps without local browser execution.
+
 ## Supply chain and dependency security
 
 * [OSV-Scanner](https://github.com/google/osv-scanner) - Scans lockfiles, SBOMs and container images against the OSV.dev vulnerability database.
