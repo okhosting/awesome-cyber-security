@@ -203,6 +203,7 @@ A curated list of cyber security resources and tools.
 
 
 * [BrowserBox](https://browserbox.io/go/int-okhosting-cyber-security?to=evaluate) - Commercial self-hosted remote browser isolation (RBI) for inspecting untrusted web links and giving contractors policy-controlled access to internal web apps without local browser execution.
+* [osec.one](https://b59.link/wl-okhosting-osec) - Free web security checks for SSL/TLS and security headers, email authentication (SPF, DMARC, DKIM, MTA-STS, TLS-RPT, BIMI), WAF/site protection, SHA-256 download pinning, and GitHub Actions SHA pinning; no sign-up required for public checks.
 
 ## Supply chain and dependency security
 
