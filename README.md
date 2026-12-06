@@ -175,6 +175,7 @@ A curated list of cyber security resources and tools.
 * [MCP Config Guard](https://github.com/CraftCamp1/mcp-config-guard) - Zero-dependency MIT security and reliability linter CLI, GitHub Action (SARIF 2.1.0), and VS Code/Cursor extension auditing MCP client configs and AI agent rules against 16 rules with safe `--fix` remediation.
 * [Saqr](https://usesaqr.com/) - Hosted AI security testing for live web apps, including apps built with Lovable, Bolt, Cursor or Replit. AI agents run a penetration test of the running app from the outside in a real browser, only after the owner shows the app is theirs, and each finding comes with the real request and response as proof plus a fix prompt for the coding tool. Commercial, with a free first check.
 * [Agent Primitives (ap)](https://github.com/xgbtxy/ap) - Open-source pure-Rust CLI and 37-tool MCP server (`io.github.xgbtxy/ap`) featuring Tree-sitter AST mapping, 7-axis Solidity smart-contract security attack-surface scanning, FTS5 log triage, headless CDP probing, and OS process sandboxing.
+* [PolicyCortex](https://github.com/PolicyCortex/policycortex-mcp) - Open-source read-only MCP server and compliance platform for NIST SP 800-53 and 800-171, CMMC, and continuous ATO, verifying Proof of State, Proof of Change, and Proof of Agency via offline SHA3-256 hash-chained evidence packages (hosted read-only endpoint: `https://api.policycortex.com/mcp`).
 
 ## Secure web application tools
 
