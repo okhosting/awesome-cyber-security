@@ -177,6 +177,7 @@ A curated list of cyber security resources and tools.
 * [Agent Primitives (ap)](https://github.com/xgbtxy/ap) - Open-source pure-Rust CLI and 37-tool MCP server (`io.github.xgbtxy/ap`) featuring Tree-sitter AST mapping, 7-axis Solidity smart-contract security attack-surface scanning, FTS5 log triage, headless CDP probing, and OS process sandboxing.
 * [PolicyCortex](https://github.com/PolicyCortex/policycortex-mcp) - Open-source read-only MCP server and compliance platform for NIST SP 800-53 and 800-171, CMMC, and continuous ATO, verifying Proof of State, Proof of Change, and Proof of Agency via offline SHA3-256 hash-chained evidence packages (hosted read-only endpoint: `https://api.policycortex.com/mcp`).
 * [shipvet](https://github.com/bradley0710/shipvet) - Zero-dependency local-first AI code, slopsquatting, BiDi Unicode, OpenAPI contract, IaC, copyleft SBOM, and MCP config security gate CLI, 10-tool stdio MCP server (`io.github.bradley0710/shipvet`), GitHub Action, and VS Code/Cursor extension (MIT core with optional Pro features).
+* [Sovereign Verify MCP](https://github.com/pjrpjr/sovereign-verify-mcp) - Zero-dependency Python 3 stdlib MCP server (`io.github.pjrpjr/sovereign-verify-mcp`), CLI, and GitHub Action (`sovereign-verify-action`) covering 14 offline compliance and security verifiers (EU AI Act Annex IV, EU DORA RoI, EU NIS2, US SEC Cyber 8-K, EU CRA SBOM/OpenVEX, HIPAA Safe Harbor, DOJ Part 202, Datadog-to-MetricsQL) with Ed25519 + RFC 3161 receipts (MIT).
 
 ## Secure web application tools
 
