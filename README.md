@@ -43,7 +43,7 @@ A curated list of cyber security resources and tools.
 
 * [The Exploit Database](https://www.exploit-db.com/) - The Exploit Database is maintained by Offensive Security, an information security training company that provides various Information Security Certifications as well as high end penetration testing services.
 
-* [0day.today](https://en.0day.today/) - 0day.today - Biggest Exploits Database and 0day market - The Underground, is one of the world's most popular and comprehensive computer security web sites.
+* [0day.today](https://0day.today/) - 0day.today - Biggest Exploits Database and 0day market - The Underground, is one of the world's most popular and comprehensive computer security web sites.
 
 * [RAPID7](https://www.rapid7.com/db/) - A curated repository of vetted computer software exploits and exploitable vulnerabilities.
 
@@ -177,7 +177,6 @@ A curated list of cyber security resources and tools.
 * [Saqr](https://usesaqr.com/) - Hosted AI security testing for live web apps, including apps built with Lovable, Bolt, Cursor or Replit. AI agents run a penetration test of the running app from the outside in a real browser, only after the owner shows the app is theirs, and each finding comes with the real request and response as proof plus a fix prompt for the coding tool. Commercial, with a free first check.
 * [Agent Primitives (ap)](https://github.com/xgbtxy/ap) - Open-source pure-Rust CLI and 37-tool MCP server (`io.github.xgbtxy/ap`) featuring Tree-sitter AST mapping, 7-axis Solidity smart-contract security attack-surface scanning, FTS5 log triage, headless CDP probing, and OS process sandboxing.
 * [PolicyCortex](https://github.com/PolicyCortex/policycortex-mcp) - Open-source read-only MCP server and compliance platform for NIST SP 800-53 and 800-171, CMMC, and continuous ATO, verifying Proof of State, Proof of Change, and Proof of Agency via offline SHA3-256 hash-chained evidence packages (hosted read-only endpoint: `https://api.policycortex.com/mcp`).
-* [shipvet](https://github.com/bradley0710/shipvet) - Zero-dependency local-first AI code, slopsquatting, BiDi Unicode, OpenAPI contract, IaC, copyleft SBOM, and MCP config security gate CLI, 10-tool stdio MCP server (`io.github.bradley0710/shipvet`), GitHub Action, and VS Code/Cursor extension (MIT core with optional Pro features).
 * [Sovereign Verify MCP](https://github.com/pjrpjr/sovereign-verify-mcp) - Zero-dependency Python 3 stdlib MCP server (`io.github.pjrpjr/sovereign-verify-mcp`), CLI, and GitHub Action (`sovereign-verify-action`) covering 14 offline compliance and security verifiers (EU AI Act Annex IV, EU DORA RoI, EU NIS2, US SEC Cyber 8-K, EU CRA SBOM/OpenVEX, HIPAA Safe Harbor, DOJ Part 202, Datadog-to-MetricsQL) with Ed25519 + RFC 3161 receipts (MIT).
 
 ## Secure web application tools
@@ -224,7 +223,6 @@ A curated list of cyber security resources and tools.
 * [MDN HTTP Observatory](https://developer.mozilla.org/en-US/observatory) - Analyzes website HTTP security configurations and security best practices.
 * [SecurityHeaders.com](https://securityheaders.com/) - Analyzes HTTP security headers deployed by a website.
 * [Google CSP Evaluator](https://csp-evaluator.withgoogle.com/) - Analyzes Content Security Policy configurations for security weaknesses.
-* [CORS Checker](https://corscheck.com/) - Online tool for testing website CORS configurations.
 * [Hardenize](https://www.hardenize.com/) - Assesses domain, DNS, TLS, certificate, and email security configurations.
 * [Sucuri SiteCheck](https://sitecheck.sucuri.net/) - Online website malware and security scanner.
 * [WebCheck](https://web-check.xyz/) - Online tool for website reconnaissance and security analysis.
