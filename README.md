@@ -208,6 +208,7 @@ A curated list of cyber security resources and tools.
 * [osec.one](https://b59.link/wl-okhosting-osec) - Free web security checks for SSL/TLS and security headers, email authentication (SPF, DMARC, DKIM, MTA-STS, TLS-RPT, BIMI), WAF/site protection, SHA-256 download pinning, and GitHub Actions SHA pinning; no sign-up required for public checks.
 * [Orbit Security](https://github.com/CmfH009/Orbit-Security) - Open-source read-only external attack surface auditor (Python CLI + zero-backend browser RFC-8484 DoH scanner) for 52-provider dangling CNAME takeovers, RFC 7489 DMARC/SPF/CAA, crt.sh Certificate Transparency shadow certs, and SARIF 2.1.0 CI gates; no sign-up required.
 
+* [isitcooked](https://github.com/ukraine/isitcooked) - Free passive pre-launch check for web apps: security headers, SPF/DMARC, exposed /.env and /.git, and public source maps. Zero-dependency Node CLI (`npx isitcooked <domain>`) and GitHub Action; runs locally, no API key or sign-up.
 ## Supply chain and dependency security
 
 * [OSV-Scanner](https://github.com/google/osv-scanner) - Scans lockfiles, SBOMs and container images against the OSV.dev vulnerability database.
