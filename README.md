@@ -29,6 +29,8 @@ A curated list of cyber security resources and tools.
 
 * [Awesome Command & Control (C2)](https://github.com/loseys/awesome-c2-frameworks) - A curated list of awesome Command and Control (C2) frameworks, tools and resources for Red Team operations and adversary simulation.
 
+* [Awesome Security Agent Harnesses](https://github.com/Ed-Marcavage/awesome-security-agent-harnesses) - A curated list of open-source AI pentesting tools, AI SOC agents, and agent harnesses for code audit, vulnerability discovery, fuzzing and reverse engineering.
+
 ## Threat databases and alerts
 
 * [ATT&CK](https://attack.mitre.org/) - ATT&CK is a knowledge base of cyber adversary behavior and taxonomy for adversarial actions across their lifecycle. ATT&CK has two parts: ATT&CK for Enterprise, which covers behavior against enterprise IT networks and cloud, and ATT&CK for Mobile, which focuses on behavior against mobile devices.
@@ -171,6 +173,7 @@ A curated list of cyber security resources and tools.
 * [GuardBee](https://app.guardbee.ai) - AI security platform that scans websites, APIs, and AI applications for issues such as OWASP Top 10 flaws, SSL/TLS misconfigurations, exposed secrets, and prompt-injection risk, delivering modular, actionable reports.
 * [SafetyCard](https://github.com/safetycard/safetycard) - Safety-check MCP servers and AI agents against the OWASP agentic Top 10, and get the safest setup to run them. Open-source plugin for Claude Code and Codex.
 * [CybeDefend](https://github.com/CybeDefend/cybedefend) - Open-source security audit run from a coding agent: Opengrep, Trivy, Gitleaks and zizmor first, then the agent hunts business logic and access-rights flaws and proves each one with an exploit written as a test. Self-hosted dashboard, AGPL-3.0.
+* [Ironheights](https://github.com/Frank-Masciopinto/ironheights) - Open-source, rule-based scanner that checks AI agent skills before install for prompt injection, credential reads, remote-exec installs and persistence; runs locally as a CLI, MCP server or bundled skill. Apache-2.0, early-stage.
 * [HOG3 Security](https://hog3.com/) - Continuous autonomous AI pentesting for applications, APIs, and infrastructure.
 * [OLEG x402 Security & Verification MCP](https://github.com/foredstudio/oleg-x402-tools) - Open-source Streamable HTTP MCP server (`https://x402.fored.id/mcp`) and HTTP 402 (Base USDC) security API suite with automated auditors for DNS/TLS, HTTP headers, CORS/CSP, JWT, OSV CVEs, Dockerfile/K8s/Terraform, MCP servers, and Solidity smart contracts, plus a free web scanner at [fored.id/audit](https://fored.id/audit).
 * [MCP Config Guard](https://github.com/CraftCamp1/mcp-config-guard) - Zero-dependency MIT security and reliability linter CLI, GitHub Action (SARIF 2.1.0), and VS Code/Cursor extension auditing MCP client configs and AI agent rules against 16 rules with safe `--fix` remediation.
@@ -197,19 +200,18 @@ A curated list of cyber security resources and tools.
 * [ScanMalware](https://scanmalware.com/) - Free URL scanner that runs a link in isolated analysis environments, records what the page loads and runs, and checks it against YARA, antivirus and IDS rules, threat feeds and AI for a phishing or malware verdict with the evidence. Every public scan is searchable by domain, IP, ASN, JARM or favicon hash.
 * [Security Headers Checker](https://penetrationtestservices.com/tools/security-headers-checker/) - Free web tool that grades the HTTP security headers of a public page; no sign-up required.
 * [Madsalt Supabase Checker](https://madsalt.tech/tools/supabase-security-check/) - Free read-only scan of a Supabase project: 46 checks on RLS, grants, functions, auth and storage settings, with fix SQL for each finding; never reads table rows.
+* [VibeShield CLI](https://github.com/zColdWater/vibeshield-cli) - MIT-licensed, zero-dependency Node.js CLI and GitHub Action for read-only web application security checks: TLS 443 and CNAME takeover, full JS bundle scanning across 52 secret patterns, 28 SPA-filtered sensitive endpoint probes, Supabase PostgREST RLS and Firebase RTDB/Firestore checks, CSP syntax parsing, and passive framework CVE matching. Free hosted web scanner available; optional one-time paid remediation pack.
 * [OmniForge VibeShield](https://shipbastion.com/) - Free read-only web and AI app security scanner (116+ checks across TLS 443, CNAME takeover, 24 JS bundles for 52 secret patterns, 28 sensitive endpoint probes, Supabase RLS and Firebase rules, and CSP/header grading); no sign-up required, with optional paid remediation packs and an MIT CLI/MCP companion.
 * [PDF Redaction Leak Checker](https://lukaslabs.top/tools/pdf-redaction-checker) - Free, MIT-licensed in-browser PDF redaction auditor (with a zero-dependency Python CLI companion) that checks redacted PDFs locally for hidden text layers, hex/UTF-16BE `FlateDecode` stream leaks, unscrubbed XMP/Info metadata, and prior `%%EOF` incremental revisions; no file upload or sign-up required.
-
 * [Contentum Check](https://github.com/techfunder/contentum-check) - Free, MIT-licensed passive check of one domain (TLS, security headers, SPF, DMARC, MTA-STS, CAA, security.txt) with plain-English fixes; CLI, GitHub Action and MCP server, no dependencies.
 * [AuthGate Core](https://github.com/oppo2357/authgate-core) - Zero-dependency TypeScript OAuth 2.1 S256 PKCE and RFC 9449 DPoP proof verifier core with replay-resistant `jti` binding and an interactive [browser attack simulator](https://oppo2357.github.io/neon-forge-arcade/authgate/?ref=okhosting-cybersec). MIT.
-
-
 * [BrowserBox](https://browserbox.io/go/int-okhosting-cyber-security?to=evaluate) - Commercial self-hosted remote browser isolation (RBI) for inspecting untrusted web links and giving contractors policy-controlled access to internal web apps without local browser execution. Commercial licensing starts at $119 per seat per year; a valid license is required.
 * [osec.one](https://b59.link/wl-okhosting-osec) - Free web security checks for SSL/TLS and security headers, email authentication (SPF, DMARC, DKIM, MTA-STS, TLS-RPT, BIMI), WAF/site protection, SHA-256 download pinning, and GitHub Actions SHA pinning; no sign-up required for public checks.
 * [Orbit Security](https://github.com/CmfH009/Orbit-Security) - Open-source read-only external attack surface auditor (Python CLI + zero-backend browser RFC-8484 DoH scanner) for 52-provider dangling CNAME takeovers, RFC 7489 DMARC/SPF/CAA, crt.sh Certificate Transparency shadow certs, and SARIF 2.1.0 CI gates; no sign-up required.
-
 * [isitcooked](https://github.com/ukraine/isitcooked) - Free passive pre-launch check for web apps: security headers, SPF/DMARC, exposed /.env and /.git, and public source maps. Zero-dependency Node CLI (`npx isitcooked <domain>`) and GitHub Action; runs locally, no API key or sign-up.
 * [AutoCat Solana Token Scanner](https://autocatsol.com/) - Free read-only browser check of any Solana token: rug score with its open flags, mint and freeze authority, top-holder and bundle concentration, plus an MCP server agents can call; no wallet, API key or sign-up.
+* [es-python](https://eyalsec.com/) - Python runtime that follows untrusted input to SQL, shell and file operations and reports or stops each flow.
+
 ## Supply chain and dependency security
 
 * [OSV-Scanner](https://github.com/google/osv-scanner) - Scans lockfiles, SBOMs and container images against the OSV.dev vulnerability database.
