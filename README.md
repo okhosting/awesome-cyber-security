@@ -211,6 +211,7 @@ A curated list of cyber security resources and tools.
 * [isitcooked](https://github.com/ukraine/isitcooked) - Free passive pre-launch check for web apps: security headers, SPF/DMARC, exposed /.env and /.git, and public source maps. Zero-dependency Node CLI (`npx isitcooked <domain>`) and GitHub Action; runs locally, no API key or sign-up.
 * [AutoCat Solana Token Scanner](https://autocatsol.com/) - Free read-only browser check of any Solana token: rug score with its open flags, mint and freeze authority, top-holder and bundle concentration, plus an MCP server agents can call; no wallet, API key or sign-up.
 * [es-python](https://eyalsec.com/) - Python runtime that follows untrusted input to SQL, shell and file operations and reports or stops each flow.
+* [12happy SSL Checker](https://www.12hpy.com/tools/ssl-checker) - Free check of a site's TLS certificate: valid or not, expiry date and days left, plus whether the site answers from New York, Amsterdam and Tel Aviv. No sign-up.
 
 ## Supply chain and dependency security
 
