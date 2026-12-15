@@ -209,6 +209,7 @@ A curated list of cyber security resources and tools.
 * [Orbit Security](https://github.com/CmfH009/Orbit-Security) - Open-source read-only external attack surface auditor (Python CLI + zero-backend browser RFC-8484 DoH scanner) for 52-provider dangling CNAME takeovers, RFC 7489 DMARC/SPF/CAA, crt.sh Certificate Transparency shadow certs, and SARIF 2.1.0 CI gates; no sign-up required.
 
 * [isitcooked](https://github.com/ukraine/isitcooked) - Free passive pre-launch check for web apps: security headers, SPF/DMARC, exposed /.env and /.git, and public source maps. Zero-dependency Node CLI (`npx isitcooked <domain>`) and GitHub Action; runs locally, no API key or sign-up.
+* [es-python](https://eyalsec.com/) - Python runtime that follows untrusted input to SQL, shell and file operations and reports or stops each flow.
 ## Supply chain and dependency security
 
 * [OSV-Scanner](https://github.com/google/osv-scanner) - Scans lockfiles, SBOMs and container images against the OSV.dev vulnerability database.
