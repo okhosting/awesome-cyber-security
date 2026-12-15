@@ -29,6 +29,8 @@ A curated list of cyber security resources and tools.
 
 * [Awesome Command & Control (C2)](https://github.com/loseys/awesome-c2-frameworks) - A curated list of awesome Command and Control (C2) frameworks, tools and resources for Red Team operations and adversary simulation.
 
+* [Awesome Security Agent Harnesses](https://github.com/Ed-Marcavage/awesome-security-agent-harnesses) - A curated list of open-source AI pentesting tools, AI SOC agents, and agent harnesses for code audit, vulnerability discovery, fuzzing and reverse engineering.
+
 ## Threat databases and alerts
 
 * [ATT&CK](https://attack.mitre.org/) - ATT&CK is a knowledge base of cyber adversary behavior and taxonomy for adversarial actions across their lifecycle. ATT&CK has two parts: ATT&CK for Enterprise, which covers behavior against enterprise IT networks and cloud, and ATT&CK for Mobile, which focuses on behavior against mobile devices.
