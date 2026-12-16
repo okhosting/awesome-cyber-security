@@ -81,6 +81,7 @@ A curated list of cyber security resources and tools.
 * [Agentic Attack Detections](https://github.com/ThreatDefence/agentic-attack-detections) - Open-source detection rules, hunting queries and indicator feeds for AI agent attack frameworks such as ARTEX, Cairn, PentAGI, HexStrike, CyberStrikeAI and Strix, in KQL, Sigma, Suricata, Zeek, YARA and STIX 2.1.
 * [Stealer Fingerprints](https://github.com/cystack/stealer-fingerprints) - Public research catalog of observed information-stealer log formats, with representative scrubbed samples, family context, recognition anchors, ATT&CK mappings, and a local matcher for exported logs.
 * [FlawDB](https://flawdb.com/) - Vulnerability database aggregating CVE, NVD, GitHub Security Advisories and OSV with CISA KEV and EPSS enrichment, package version checks, RSS feeds, a JSON API and MCP access.
+* [NetAPI Domain Datasets](https://netapi.com/datasets-all-domains/) - Daily datasets of all registered domains in 1,400+ TLDs with nameservers, IP, registrar and WHOIS dates, plus daily lists of the domains registered and deleted in the last 24 hours.
 
 ## Security advice and guidance
 
