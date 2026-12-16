@@ -102,6 +102,8 @@ A curated list of cyber security resources and tools.
 
 * [Vibe coding security risks: 5 holes I reproduced](https://madsalt.tech/blog/vibe-coding-security-risks/) - What goes wrong in apps built with AI tools, with numbers from three studies and five access holes reproduced on a local Supabase stack, plus how to check yours.
 
+* [Small Business Cybersecurity Self-Assessment](https://cyberchecklists.com/security-self-assessment.html) - Free 20-question self-assessment for small businesses with an instant score, a prioritized fix list and a printable PDF. No sign-up.
+
 ## Lists of cyber security resources
 
 * [Celerium Cybersecurity Resources](https://www.celerium.com/intelligence) - Celerium (formerly Dark Cubed)’s intelligence hub with free cybersecurity resources for businesses and their customers.
