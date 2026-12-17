@@ -217,6 +217,8 @@ A curated list of cyber security resources and tools.
 * [es-python](https://eyalsec.com/) - Python runtime that follows untrusted input to SQL, shell and file operations and reports or stops each flow.
 * [12happy SSL Checker](https://www.12hpy.com/tools/ssl-checker) - Free check of a site's TLS certificate: valid or not, expiry date and days left, plus whether the site answers from New York, Amsterdam and Tel Aviv. No sign-up.
 
+* [Impostro](https://impostro.com) - Check which lookalike domains impersonating a brand resolve, free with no account.
+
 ## Supply chain and dependency security
 
 * [OSV-Scanner](https://github.com/google/osv-scanner) - Scans lockfiles, SBOMs and container images against the OSV.dev vulnerability database.
