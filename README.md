@@ -238,6 +238,7 @@ A curated list of cyber security resources and tools.
 * [Hardenize](https://www.hardenize.com/) - Assesses domain, DNS, TLS, certificate, and email security configurations.
 * [Sucuri SiteCheck](https://sitecheck.sucuri.net/) - Online website malware and security scanner.
 * [WebCheck](https://web-check.xyz/) - Online tool for website reconnaissance and security analysis.
+* [es-chromium web scan](https://eyalsec.com/tools/es-chromium) - Free online DOM XSS scanner that shows where data from the URL, referrer or messages reaches HTML or script.
 * [sentinel-lint](https://github.com/draarivpatel-ui/sentinel-lint) - Zero-dependency security policy linter with SARIF 2.1.0 output for repositories, GitHub Actions workflows and MCP configurations.
 * [NexusShield (it-solutions-suite)](https://github.com/itsolutions-global/it-solutions-suite) - Zero-dependency Python CLI, GitHub Action ([Marketplace](https://github.com/marketplace/actions/nexusshield-secret-license-gate)), and pre-commit hook for local secret scanning (Shannon entropy + API token patterns), CycloneDX v1.5 SBOM generation, CVE auditing, and SPDX license risk checks, plus client-side browser compliance tools at [itsolutions-global.vercel.app](https://itsolutions-global.vercel.app).
 * [npm-install-audit](https://github.com/cryptostrapon/npm-install-audit) - Read-only CLI and GitHub Action that checks a repository you did not write for install hooks and other code that runs before or during npm install.
