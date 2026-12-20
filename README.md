@@ -219,6 +219,7 @@ A curated list of cyber security resources and tools.
 * [Scanify](https://scanify.to/) - Free link, file and IP checker: follows the redirect chain, checks domain age, the TLS certificate and brand look-alikes, and gives an allow, review or block verdict with reasons. Keyless REST API.
 
 * [Impostro](https://impostro.com) - Check which lookalike domains impersonating a brand resolve, free with no account.
+* [waba-raw-hmac](https://github.com/kinverylong-ai/waba-raw-hmac) - MIT-licensed, zero-dependency Node.js (ESM/CJS) library and GitHub Action for constant-time Meta WhatsApp Cloud API X-Hub-Signature-256 verification over raw buffers.
 
 ## Supply chain and dependency security
 
