@@ -243,6 +243,7 @@ A curated list of cyber security resources and tools.
 * [NexusShield (it-solutions-suite)](https://github.com/itsolutions-global/it-solutions-suite) - Zero-dependency Python CLI, GitHub Action ([Marketplace](https://github.com/marketplace/actions/nexusshield-secret-license-gate)), and pre-commit hook for local secret scanning (Shannon entropy + API token patterns), CycloneDX v1.5 SBOM generation, CVE auditing, and SPDX license risk checks, plus client-side browser compliance tools at [itsolutions-global.vercel.app](https://itsolutions-global.vercel.app).
 * [npm-install-audit](https://github.com/cryptostrapon/npm-install-audit) - Read-only CLI and GitHub Action that checks a repository you did not write for install hooks and other code that runs before or during npm install.
 * [QuorumProof Verify](https://github.com/Quorum-Proof/quorumproof-verify) - Zero-dependency Python CLI for offline SHA-256 and Ed25519 verification of release evidence bundles and deterministic CSV/SQL parity checks.
+* [Mario Radar](https://github.com/SimplibotAI/mario-plugin) - MIT-licensed plugin for coding agents (Claude Code, OpenCode, Antigravity, Copilot CLI) and GitHub Action that report breaches and flaws in the online services and packages a project uses; the alert service is hosted, with a free tier.
 
 ## Secure Software Development (OWASP)
 
