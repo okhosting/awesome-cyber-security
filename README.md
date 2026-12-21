@@ -170,6 +170,9 @@ A curated list of cyber security resources and tools.
 - [Real-World Bug Hunting](https://amzn.to/3ZLqc3F) by Peter Yaworski
 
 ## AI-powered security tools
+
+- [agent-skill-vet](https://github.com/Oviainc/agent-skill-vet-ovia-inc) - Static vetting of an AI agent skill before install: compares what the skill discloses against what its code does, without running it. Local, offline, verdict with findings.
+
 * [Cynative](https://github.com/cynative/cynative) - Open-source cybersecurity deep research agent for cloud, runtime and code - connects to AWS, GCP, Azure, K8s, GitHub & GitLab. Read-only CLI built in Go.
 * [Skill Safe](https://skillsafe.online/) - Free agent-skill security scanner that reviews public skill URLs or uploaded source files for prompt injection, exfiltration, dangerous actions, and permission risks before installation.
 * [HOL Guard](https://github.com/hashgraph-online/hol-guard) - Apache-2.0 local security tool that reviews supported AI-agent actions before execution and scans plugins, skills and MCP configurations.
@@ -221,6 +224,9 @@ A curated list of cyber security resources and tools.
 * [Impostro](https://impostro.com) - Check which lookalike domains impersonating a brand resolve, free with no account.
 
 ## Supply chain and dependency security
+
+- [cicd-posture-check](https://github.com/Oviainc/cicd-posture-check-ovia-inc) - Scores the CI/CD security posture of a GitHub organisation from an exported inventory of members, tokens, repositories and workflows. Local, no credentials handled.
+
 
 * [OSV-Scanner](https://github.com/google/osv-scanner) - Scans lockfiles, SBOMs and container images against the OSV.dev vulnerability database.
 * [DataDog/supply-chain-firewall](https://github.com/DataDog/supply-chain-firewall) - Blocks installation of malicious and vulnerable PyPI and npm packages on developer workstations.
