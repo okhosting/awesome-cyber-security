@@ -273,6 +273,7 @@ A curated list of cyber security resources and tools.
 * [TryHackMe](https://tryhackme.com)
 * [Hackthebox](https://hackthebox.com)
 * [Blueteamlabs](https://blueteamlabs.online)
+* [Better Hacker](https://betterhacker.org) - Free beginner cybersecurity lessons, hands-on labs, practical field guides, and defensive security investigations.
 * [overthewire](https://overthewire.org)
 * [cyberdefenders](https://cyberdefenders.org)
 * [The XSS Rat](https://thexssrat.com)
