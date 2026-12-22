@@ -104,6 +104,8 @@ A curated list of cyber security resources and tools.
 
 * [Small Business Cybersecurity Self-Assessment](https://cyberchecklists.com/security-self-assessment.html) - Free 20-question self-assessment for small businesses with an instant score, a prioritized fix list and a printable PDF. No sign-up.
 
+* [Phishing quiz](https://cv.cm/en/tests/phishing/) - Free 12-question quiz on spotting scam emails, texts, calls and look-alike links. Every answer is explained, and the page lists its sources (CISA, FTC, NCSC). Nine languages, no sign-up.
+
 ## Lists of cyber security resources
 
 * [Celerium Cybersecurity Resources](https://www.celerium.com/intelligence) - Celerium (formerly Dark Cubed)’s intelligence hub with free cybersecurity resources for businesses and their customers.
