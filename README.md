@@ -83,6 +83,7 @@ A curated list of cyber security resources and tools.
 * [FlawDB](https://flawdb.com/) - Vulnerability database aggregating CVE, NVD, GitHub Security Advisories and OSV with CISA KEV and EPSS enrichment, package version checks, RSS feeds, a JSON API and MCP access.
 * [vimplement CISA KEV & NVD CVE Lookup](https://vimplement-tools.pages.dev/cve-kev-lookup/) - Free browser lookup cross-referencing US CISA Known Exploited Vulnerabilities with NIST NVD CVE 2.0 records, confirmed ransomware campaign flags, CVSS scores, and remediation due dates with JSON/CSV export; no sign-up required.
 * [NetAPI Domain Datasets](https://netapi.com/datasets-all-domains/) - Daily datasets of all registered domains in 1,400+ TLDs with nameservers, IP, registrar and WHOIS dates, plus daily lists of the domains registered and deleted in the last 24 hours.
+* [vciy](https://vciy.com/kev) - CISA Known Exploited Vulnerabilities and multi-authority CVE catalog cross-checked against NIST NVD, assigning CNAs, and FIRST EPSS, with zero-login client-side lockfile and OpenVEX checks.
 
 ## Security advice and guidance
 
