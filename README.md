@@ -105,6 +105,7 @@ A curated list of cyber security resources and tools.
 * [Small Business Cybersecurity Self-Assessment](https://cyberchecklists.com/security-self-assessment.html) - Free 20-question self-assessment for small businesses with an instant score, a prioritized fix list and a printable PDF. No sign-up.
 
 * [Phishing quiz](https://cv.cm/en/tests/phishing/) - Free 12-question quiz on spotting scam emails, texts, calls and look-alike links. Every answer is explained, and the page lists its sources (CISA, FTC, NCSC). Nine languages, no sign-up.
+* [NosisTech AI Governance Templates](https://github.com/nosistech/governance-templates) - Four templates that help small and mid-size companies use AI safely: an AI acceptable-use policy, an AI tool register, an AI vendor security questionnaire, and an AI incident response playbook. Each comes in Word and Excel, with a generic version and examples for three industries. Licensed CC BY 4.0.
 
 ## Lists of cyber security resources
 
@@ -172,6 +173,9 @@ A curated list of cyber security resources and tools.
 - [Real-World Bug Hunting](https://amzn.to/3ZLqc3F) by Peter Yaworski
 
 ## AI-powered security tools
+
+- [agent-skill-vet](https://github.com/Oviainc/agent-skill-vet-ovia-inc) - Static vetting of an AI agent skill before install: compares what the skill discloses against what its code does, without running it. Local, offline, verdict with findings.
+
 * [Cynative](https://github.com/cynative/cynative) - Open-source cybersecurity deep research agent for cloud, runtime and code - connects to AWS, GCP, Azure, K8s, GitHub & GitLab. Read-only CLI built in Go.
 * [Skill Safe](https://skillsafe.online/) - Free agent-skill security scanner that reviews public skill URLs or uploaded source files for prompt injection, exfiltration, dangerous actions, and permission risks before installation.
 * [HOL Guard](https://github.com/hashgraph-online/hol-guard) - Apache-2.0 local security tool that reviews supported AI-agent actions before execution and scans plugins, skills and MCP configurations.
@@ -187,6 +191,8 @@ A curated list of cyber security resources and tools.
 * [Agent Primitives (ap)](https://github.com/xgbtxy/ap) - Open-source pure-Rust CLI and 37-tool MCP server (`io.github.xgbtxy/ap`) featuring Tree-sitter AST mapping, 7-axis Solidity smart-contract security attack-surface scanning, FTS5 log triage, headless CDP probing, and OS process sandboxing.
 * [PolicyCortex](https://github.com/PolicyCortex/policycortex-mcp) - Open-source read-only MCP server and compliance platform for NIST SP 800-53 and 800-171, CMMC, and continuous ATO, verifying Proof of State, Proof of Change, and Proof of Agency via offline SHA3-256 hash-chained evidence packages (hosted read-only endpoint: `https://api.policycortex.com/mcp`).
 * [Sovereign Verify MCP](https://github.com/pjrpjr/sovereign-verify-mcp) - Zero-dependency Python 3 stdlib MCP server (`io.github.pjrpjr/sovereign-verify-mcp`), CLI, and GitHub Action (`sovereign-verify-action`) covering 14 offline compliance and security verifiers (EU AI Act Annex IV, EU DORA RoI, EU NIS2, US SEC Cyber 8-K, EU CRA SBOM/OpenVEX, HIPAA Safe Harbor, DOJ Part 202, Datadog-to-MetricsQL) with Ed25519 + RFC 3161 receipts (MIT).
+* [Agent Reliability Analyzer](https://github.com/trustabl/agent-reliability-analyzer) - Apache-2.0 Go scanner for AI agent and MCP server source across nine agent SDKs and seven languages. Deterministic rules flag tool grants wider than the declared role, agents with shell tools and no input guardrails, untyped tool parameters, missing timeouts and retries, and unbounded agent loops, scoring each tool, agent, subagent and skill separately. Human, JSON or SARIF 2.1.0 output with CI exit codes; also runs as a local stdio MCP server. Scanning is fully local, with no account, upload or model call.
+* [Trustabl Probe](https://github.com/trustabl/agent-network-access-probe) - Apache-2.0 Go CLI that runs an agent tool in an isolated OpenShell sandbox, records the network destinations it actually reaches, and drafts a least-privilege OpenShell network policy from that evidence; cloud metadata endpoints and link-local addresses are always excluded from the draft. A static pass flags hardcoded credentials and missing timeouts in Python, Go, JavaScript/TypeScript, Ruby and Shell, tools containing a side-effecting call shape are not executed unless explicitly allowed, and a session can be signed with Sigstore keyless attestation.
 
 ## Secure web application tools
 
@@ -219,10 +225,14 @@ A curated list of cyber security resources and tools.
 * [es-python](https://eyalsec.com/) - Python runtime that follows untrusted input to SQL, shell and file operations and reports or stops each flow.
 * [12happy SSL Checker](https://www.12hpy.com/tools/ssl-checker) - Free check of a site's TLS certificate: valid or not, expiry date and days left, plus whether the site answers from New York, Amsterdam and Tel Aviv. No sign-up.
 * [Scanify](https://scanify.to/) - Free link, file and IP checker: follows the redirect chain, checks domain age, the TLS certificate and brand look-alikes, and gives an allow, review or block verdict with reasons. Keyless REST API.
+* [HackerMe](https://hackerme.ai/) - External website security scanner that explains each finding in plain language; free tier includes daily automated scans.
 
 * [Impostro](https://impostro.com) - Check which lookalike domains impersonating a brand resolve, free with no account.
 
 ## Supply chain and dependency security
+
+- [cicd-posture-check](https://github.com/Oviainc/cicd-posture-check-ovia-inc) - Scores the CI/CD security posture of a GitHub organisation from an exported inventory of members, tokens, repositories and workflows. Local, no credentials handled.
+
 
 * [OSV-Scanner](https://github.com/google/osv-scanner) - Scans lockfiles, SBOMs and container images against the OSV.dev vulnerability database.
 * [DataDog/supply-chain-firewall](https://github.com/DataDog/supply-chain-firewall) - Blocks installation of malicious and vulnerable PyPI and npm packages on developer workstations.
@@ -245,6 +255,8 @@ A curated list of cyber security resources and tools.
 * [NexusShield (it-solutions-suite)](https://github.com/itsolutions-global/it-solutions-suite) - Zero-dependency Python CLI, GitHub Action ([Marketplace](https://github.com/marketplace/actions/nexusshield-secret-license-gate)), and pre-commit hook for local secret scanning (Shannon entropy + API token patterns), CycloneDX v1.5 SBOM generation, CVE auditing, and SPDX license risk checks, plus client-side browser compliance tools at [itsolutions-global.vercel.app](https://itsolutions-global.vercel.app).
 * [npm-install-audit](https://github.com/cryptostrapon/npm-install-audit) - Read-only CLI and GitHub Action that checks a repository you did not write for install hooks and other code that runs before or during npm install.
 * [QuorumProof Verify](https://github.com/Quorum-Proof/quorumproof-verify) - Zero-dependency Python CLI for offline SHA-256 and Ed25519 verification of release evidence bundles and deterministic CSV/SQL parity checks.
+* [agents-md-appsec-starter](https://github.com/cve-fix-playbook/agents-md-appsec-starter) - MIT-licensed AGENTS.md guardrails that tell AI coding agents (Claude Code, Cursor, Codex, Copilot) not to guess fixed versions or cross a major version without approval, plus an OSV-Scanner GitHub Actions workflow that fails pull requests introducing new known vulnerabilities.
+* [Mario Radar](https://github.com/SimplibotAI/mario-plugin) - MIT-licensed plugin for coding agents (Claude Code, OpenCode, Antigravity, Copilot CLI) and GitHub Action that report breaches and flaws in the online services and packages a project uses; the alert service is hosted, with a free tier.
 
 ## Secure Software Development (OWASP)
 
@@ -275,6 +287,7 @@ A curated list of cyber security resources and tools.
 * [TryHackMe](https://tryhackme.com)
 * [Hackthebox](https://hackthebox.com)
 * [Blueteamlabs](https://blueteamlabs.online)
+* [Better Hacker](https://betterhacker.org) - Free beginner cybersecurity lessons, hands-on labs, practical field guides, and defensive security investigations.
 * [overthewire](https://overthewire.org)
 * [cyberdefenders](https://cyberdefenders.org)
 * [The XSS Rat](https://thexssrat.com)
