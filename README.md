@@ -31,6 +31,8 @@ A curated list of cyber security resources and tools.
 
 * [Awesome Security Agent Harnesses](https://github.com/Ed-Marcavage/awesome-security-agent-harnesses) - A curated list of open-source AI pentesting tools, AI SOC agents, and agent harnesses for code audit, vulnerability discovery, fuzzing and reverse engineering.
 
+* [Awesome MCP Security](https://github.com/Puliczek/awesome-mcp-security) - A curated list of Model Context Protocol (MCP) security resources: papers, articles, scanners, gateways, runtime protection tools and vulnerable labs.
+
 ## Threat databases and alerts
 
 * [ATT&CK](https://attack.mitre.org/) - ATT&CK is a knowledge base of cyber adversary behavior and taxonomy for adversarial actions across their lifecycle. ATT&CK has two parts: ATT&CK for Enterprise, which covers behavior against enterprise IT networks and cloud, and ATT&CK for Mobile, which focuses on behavior against mobile devices.
