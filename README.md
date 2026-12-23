@@ -110,8 +110,6 @@ A curated list of cyber security resources and tools.
 * [Phishing quiz](https://cv.cm/en/tests/phishing/) - Free 12-question quiz on spotting scam emails, texts, calls and look-alike links. Every answer is explained, and the page lists its sources (CISA, FTC, NCSC). Nine languages, no sign-up.
 * [NosisTech AI Governance Templates](https://github.com/nosistech/governance-templates) - Four templates that help small and mid-size companies use AI safely: an AI acceptable-use policy, an AI tool register, an AI vendor security questionnaire, and an AI incident response playbook. Each comes in Word and Excel, with a generic version and examples for three industries. Licensed CC BY 4.0.
 
-* [How to find malicious code in WordPress files and database](https://wpcarerescue.com/en/find-malicious-code-wordpress/) - Manual method for infections a signature scanner misses: WP-CLI checksum verification of core and wordpress.org plugins, recently modified PHP files, PHP files inside uploads, and the obfuscation functions (eval, base64_decode, gzinflate) worth searching for.
-
 ## Lists of cyber security resources
 
 * [Celerium Cybersecurity Resources](https://www.celerium.com/intelligence) - Celerium (formerly Dark Cubed)’s intelligence hub with free cybersecurity resources for businesses and their customers.
@@ -186,6 +184,7 @@ A curated list of cyber security resources and tools.
 * [HOL Guard](https://github.com/hashgraph-online/hol-guard) - Apache-2.0 local security tool that reviews supported AI-agent actions before execution and scans plugins, skills and MCP configurations.
 * [OrcaPromptVault](https://github.com/Continuum-AI-Corp/OrcaPromptVault) - Archive of system prompts and tool-call schemas captured from shipped AI coding agents and assistants, with the capture method recorded per artifact, as reference material for prompt-injection and agent-permission audits.
 * [GuardBee](https://app.guardbee.ai) - AI security platform that scans websites, APIs, and AI applications for issues such as OWASP Top 10 flaws, SSL/TLS misconfigurations, exposed secrets, and prompt-injection risk, delivering modular, actionable reports.
+- [Beacon Firewall](https://beaconfirewall.com) - Offline prompt-injection firewall for AI agents: a single binary that checks tool outputs, emails, documents and MCP tool descriptions for hidden instructions before the agent acts, fully locally. Free for individual developers on Windows and Linux; closed-source engine.
 * [SafetyCard](https://github.com/safetycard/safetycard) - Safety-check MCP servers and AI agents against the OWASP agentic Top 10, and get the safest setup to run them. Open-source plugin for Claude Code and Codex.
 * [CybeDefend](https://github.com/CybeDefend/cybedefend) - Open-source security audit run from a coding agent: Opengrep, Trivy, Gitleaks and zizmor first, then the agent hunts business logic and access-rights flaws and proves each one with an exploit written as a test. Self-hosted dashboard, AGPL-3.0.
 * [Ironheights](https://github.com/Frank-Masciopinto/ironheights) - Open-source, rule-based scanner that checks AI agent skills before install for prompt injection, credential reads, remote-exec installs and persistence; runs locally as a CLI, MCP server or bundled skill. Apache-2.0, early-stage.
