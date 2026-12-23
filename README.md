@@ -110,6 +110,8 @@ A curated list of cyber security resources and tools.
 * [Phishing quiz](https://cv.cm/en/tests/phishing/) - Free 12-question quiz on spotting scam emails, texts, calls and look-alike links. Every answer is explained, and the page lists its sources (CISA, FTC, NCSC). Nine languages, no sign-up.
 * [NosisTech AI Governance Templates](https://github.com/nosistech/governance-templates) - Four templates that help small and mid-size companies use AI safely: an AI acceptable-use policy, an AI tool register, an AI vendor security questionnaire, and an AI incident response playbook. Each comes in Word and Excel, with a generic version and examples for three industries. Licensed CC BY 4.0.
 
+* [How to find malicious code in WordPress files and database](https://wpcarerescue.com/en/find-malicious-code-wordpress/) - Manual method for infections a signature scanner misses: WP-CLI checksum verification of core and wordpress.org plugins, recently modified PHP files, PHP files inside uploads, and the obfuscation functions (eval, base64_decode, gzinflate) worth searching for.
+
 ## Lists of cyber security resources
 
 * [Celerium Cybersecurity Resources](https://www.celerium.com/intelligence) - Celerium (formerly Dark Cubed)’s intelligence hub with free cybersecurity resources for businesses and their customers.
