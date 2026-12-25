@@ -239,6 +239,8 @@ A curated list of cyber security resources and tools.
 
 * [PDF Redaction Leak Auditor & OOXML Fidelity Suite](https://github.com/Sophon-LLC/office-pdf-local-fidelity-benchmark) - MIT-licensed CLI and zero-upload browser checker ([sophon-llc.github.io/office-pdf-local-fidelity-benchmark](https://sophon-llc.github.io/office-pdf-local-fidelity-benchmark/)) that detects underlying text streams, XMP metadata, and incremental revision leaks behind black-box PDF redactions across 25 deterministic fixtures; runs 100% locally with no sign-up.
 
+* [RedactMint](https://redactmint.pages.dev/) - Free, browser-only PII and secret redactor for AI prompts, logs, `.env` files, and CSV exports with 15+ local checksum detectors (Luhn credit cards, Mod-97 IBANs, JWTs, AWS/Stripe/GitHub keys), column-level CSV masking, and reversible local AI reply restore; no upload or sign-up required.
+
 ## Supply chain and dependency security
 
 - [cicd-posture-check](https://github.com/Oviainc/cicd-posture-check-ovia-inc) - Scores the CI/CD security posture of a GitHub organisation from an exported inventory of members, tokens, repositories and workflows. Local, no credentials handled.
