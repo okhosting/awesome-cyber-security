@@ -181,6 +181,8 @@ A curated list of cyber security resources and tools.
 
 - [agent-skill-vet](https://github.com/Oviainc/agent-skill-vet-ovia-inc) - Static vetting of an AI agent skill before install: compares what the skill discloses against what its code does, without running it. Local, offline, verdict with findings.
 
+* [ToolShield Audit](https://github.com/lazarus426666/toolshield-audit) - Audits MCP servers for security risks.
+
 * [Cynative](https://github.com/cynative/cynative) - Open-source cybersecurity deep research agent for cloud, runtime and code - connects to AWS, GCP, Azure, K8s, GitHub & GitLab. Read-only CLI built in Go.
 * [Skill Safe](https://skillsafe.online/) - Free agent-skill security scanner that reviews public skill URLs or uploaded source files for prompt injection, exfiltration, dangerous actions, and permission risks before installation.
 * [HOL Guard](https://github.com/hashgraph-online/hol-guard) - Apache-2.0 local security tool that reviews supported AI-agent actions before execution and scans plugins, skills and MCP configurations.
