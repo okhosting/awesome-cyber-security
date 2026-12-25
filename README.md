@@ -245,6 +245,7 @@ A curated list of cyber security resources and tools.
 
 
 * [OSV-Scanner](https://github.com/google/osv-scanner) - Scans lockfiles, SBOMs and container images against the OSV.dev vulnerability database.
+* [Dependency Radar](https://github.com/phil-on1407/dependency-radar) - Local-first, open-source dependency scanner that traces each vulnerable package copy back to the direct dependency and scans npm, pnpm, Yarn, Go, Python, Rust, Ruby, PHP, JVM and .NET lockfiles.
 * [DataDog/supply-chain-firewall](https://github.com/DataDog/supply-chain-firewall) - Blocks installation of malicious and vulnerable PyPI and npm packages on developer workstations.
 * [GuardDog](https://github.com/DataDog/guarddog) - Identifies malicious PyPI and npm packages using Semgrep rules and package metadata heuristics.
 * [extuno](https://github.com/Extuno/extuno-cli) - Pre-install gate for pip that produces a verdict before the artifact reaches the machine, so neither build-time nor first-import code runs locally; SARIF output and CI exit codes.
