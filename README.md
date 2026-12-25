@@ -256,6 +256,7 @@ A curated list of cyber security resources and tools.
 * [ImmuniWeb SSL Security Test](https://www.immuniweb.com/ssl/) - Online assessment of SSL/TLS security configurations.
 * [MDN HTTP Observatory](https://developer.mozilla.org/en-US/observatory) - Analyzes website HTTP security configurations and security best practices.
 * [SecurityHeaders.com](https://securityheaders.com/) - Analyzes HTTP security headers deployed by a website.
+* [alexi.sh HTTP Security Headers Checker](https://alexi.sh/tools/http-security-headers) - Free header checker that grades each security header and prints the matching Nginx `add_header` and Apache `Header always set` line for every missing or weak one.
 * [Google CSP Evaluator](https://csp-evaluator.withgoogle.com/) - Analyzes Content Security Policy configurations for security weaknesses.
 * [Hardenize](https://www.hardenize.com/) - Assesses domain, DNS, TLS, certificate, and email security configurations.
 * [Sucuri SiteCheck](https://sitecheck.sucuri.net/) - Online website malware and security scanner.
