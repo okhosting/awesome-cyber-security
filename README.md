@@ -239,6 +239,8 @@ A curated list of cyber security resources and tools.
 
 * [PDF Redaction Leak Auditor & OOXML Fidelity Suite](https://github.com/Sophon-LLC/office-pdf-local-fidelity-benchmark) - MIT-licensed CLI and zero-upload browser checker ([sophon-llc.github.io/office-pdf-local-fidelity-benchmark](https://sophon-llc.github.io/office-pdf-local-fidelity-benchmark/)) that detects underlying text streams, XMP metadata, and incremental revision leaks behind black-box PDF redactions across 25 deterministic fixtures; runs 100% locally with no sign-up.
 
+* [PayPageGuard](https://github.com/Maffiay/paypage-guard-action) - Zero-dependency MIT Node.js 24 GitHub Action and free browser checker ([PCI 6.4.3 Script Checker](https://maffiay.github.io/outbound-armor-b2b-domain-kyb-mcp/tools/pci-643-script-checker/)) for PCI-DSS v4.0.1 Requirements 6.4.3 and 11.6.1 payment-page script authorization inventories, SRI/CSP static linting, and scheduled SHA-384 tamper monitoring; requires no sign-up.
+
 ## Supply chain and dependency security
 
 - [cicd-posture-check](https://github.com/Oviainc/cicd-posture-check-ovia-inc) - Scores the CI/CD security posture of a GitHub organisation from an exported inventory of members, tokens, repositories and workflows. Local, no credentials handled.
