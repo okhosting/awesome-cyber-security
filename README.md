@@ -230,6 +230,7 @@ A curated list of cyber security resources and tools.
 * [AutoCat Solana Token Scanner](https://autocatsol.com/) - Free read-only browser check of any Solana token: rug score with its open flags, mint and freeze authority, top-holder and bundle concentration, plus an MCP server agents can call; no wallet, API key or sign-up.
 * [es-python](https://eyalsec.com/) - Python runtime that follows untrusted input to SQL, shell and file operations and reports or stops each flow.
 * [12happy SSL Checker](https://www.12hpy.com/tools/ssl-checker) - Free check of a site's TLS certificate: valid or not, expiry date and days left, plus whether the site answers from New York, Amsterdam and Tel Aviv. No sign-up.
+* [Upwatchly SSL Checker](https://upwatchly.com/tools/ssl-checker/) - Inspect a website’s TLS certificate and check its expiry date.
 * [Scanify](https://scanify.to/) - Free link, file and IP checker: follows the redirect chain, checks domain age, the TLS certificate and brand look-alikes, and gives an allow, review or block verdict with reasons. Keyless REST API.
 * [HackerMe](https://hackerme.ai/) - External website security scanner that explains each finding in plain language; free tier includes daily automated scans.
 
