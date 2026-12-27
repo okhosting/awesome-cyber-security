@@ -232,6 +232,7 @@ A curated list of cyber security resources and tools.
 * [12happy SSL Checker](https://www.12hpy.com/tools/ssl-checker) - Free check of a site's TLS certificate: valid or not, expiry date and days left, plus whether the site answers from New York, Amsterdam and Tel Aviv. No sign-up.
 * [Scanify](https://scanify.to/) - Free link, file and IP checker: follows the redirect chain, checks domain age, the TLS certificate and brand look-alikes, and gives an allow, review or block verdict with reasons. Keyless REST API.
 * [HackerMe](https://hackerme.ai/) - External website security scanner that explains each finding in plain language; free tier includes daily automated scans.
+* [Lonkero](https://login.bountyy.fi/) - Attack surface mapping, version fingerprinting and vulnerability scanning for your own domains. Paid, from €79 a month.
 
 * [Impostro](https://impostro.com) - Check which lookalike domains impersonating a brand resolve, free with no account.
 
