@@ -115,6 +115,14 @@ A curated list of cyber security resources and tools.
 * [MSP Security QBR Template](https://github.com/camachosystems/msp-security-qbr-template) - Free, MIT-licensed Markdown template for MSPs and internal IT teams running quarterly security business reviews, with a compliance evidence checklist mapped to CIS Controls v8, NIST CSF 2.0, PCI DSS 4.0.1, ISO/IEC 27001:2022 Annex A, and NIS2.
 
 * [Multi-Framework Compliance Evidence Tracker](https://github.com/camachosystems/compliance-evidence-tracker) - Free, MIT-licensed CSV tracker and quarterly evidence collection guide for MSPs and internal IT teams, mapping vulnerability scanning and remediation evidence to CIS Controls v8, NIST CSF 2.0, PCI DSS 4.0.1, ISO/IEC 27001:2022 Annex A, and NIS2.
+* [SMB Vulnerability Remediation Playbooks](https://github.com/camachosystems/smb-vuln-remediation-playbooks) - Free, MIT-licensed remediation playbooks for common recurring Windows, Linux, and network vulnerability findings, with plain-English explanations, fix steps, verification steps, and rollback guidance for MSPs and internal IT teams.
+
+* [Cyber Insurance Readiness Checklist](https://github.com/camachosystems/cyber-insurance-readiness-checklist) - Free, MIT-licensed cyber insurance renewal readiness checklist, evidence tracker, and underwriting evidence packet template for MSPs and internal IT teams.
+
+* [MSP Security Onboarding Kit](https://github.com/camachosystems/msp-security-onboarding-kit) - Free, MIT-licensed onboarding kit for MSPs, vCISOs, and internal IT teams, with a 30-day checklist, scan scope authorization template, asset inventory starter, and Day 30 baseline review agenda.
+
+
+
 
 ## Lists of cyber security resources
 
