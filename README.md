@@ -364,6 +364,10 @@ A curated list of cyber security resources and tools.
 * [honeypot-auditor](https://github.com/mziqudhd92/honeypot-auditor) - Multi-protocol CLI that fingerprints whether an authorized target behaves like a low-interaction honeypot using auth/state probes and a weighted score.
 * [Whatoblock](https://whatoblock.com/) - Threat intelligence from a global honeypot network (229 sensors in 40 countries): IPs seen scanning or attacking the internet, the ports and services they target, botnet attack chains, and blocklist feeds for firewalls. Free tier available.
 
+## Endpoint protection
+
+ * [Kage](https://gitlab.com/YKupriyanov/Kage) - Open-source (GPL-3.0) macOS menu-bar app that blocks phishing, malware and tracking domains from nine threat feeds, encrypts DNS, alerts on Wi-Fi interception, watches startup folders for known Mac stealers, and freezes processes that contact known command-and-control servers.
+
 ## Contributions welcome
 
 If you wish to contribute to this list, just fork, make your changes and send me a pull request, I'll be happy to review all of your suggestions :)
