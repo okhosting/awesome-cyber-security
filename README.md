@@ -239,6 +239,8 @@ A curated list of cyber security resources and tools.
 
 * [PDF Redaction Leak Auditor & OOXML Fidelity Suite](https://github.com/Sophon-LLC/office-pdf-local-fidelity-benchmark) - MIT-licensed CLI and zero-upload browser checker ([sophon-llc.github.io/office-pdf-local-fidelity-benchmark](https://sophon-llc.github.io/office-pdf-local-fidelity-benchmark/)) that detects underlying text streams, XMP metadata, and incremental revision leaks behind black-box PDF redactions across 25 deterministic fixtures; runs 100% locally with no sign-up.
 
+* [Sumlator](https://github.com/sumlator/sumlator-security-audit) - Free zero-signup web security posture platform ([sumlator.com](https://sumlator.com/tools/headers)), MIT GitHub Action (`v2.0.0`, SARIF 2.1.0 + CVE/DNSSEC gates), zero-dependency CLI ([sumlator-cli](https://github.com/sumlator/sumlator-cli), `npx`/`brew`/`scoop`), and 20-tool remote MCP server ([sumlator-mcp](https://github.com/sumlator/sumlator-mcp)) for HTTP security headers, TLS, SPF/DMARC, tech stacks, and aggregate web CVE telemetry across 6.6M+ sites.
+
 ## Supply chain and dependency security
 
 - [cicd-posture-check](https://github.com/Oviainc/cicd-posture-check-ovia-inc) - Scores the CI/CD security posture of a GitHub organisation from an exported inventory of members, tokens, repositories and workflows. Local, no credentials handled.
