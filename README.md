@@ -156,6 +156,7 @@ A curated list of cyber security resources and tools.
 * [Gracker AI](https://gracker.ai/) - AI Cybersecurity Marketing Tool
 * [Watchtower](https://github.com/fzn0x/watchtower) - AI Pentesting Framework Automation Tool
 * [ARS3NAL](https://github.com/inflictx/Arsenal) - Offline-first, searchable arsenal of pentest & bug bounty resources: ~1500 payloads, command generator, GTFOBins, wordlists, embedded CyberChef, reverse shells and 70 checklists.
+* [FortHire Cybersecurity Jobs](https://github.com/forthire/cybersecurity-jobs?utm_source=awesome-cyber-security-okhosting&utm_medium=directory&utm_campaign=directories-20261230) - Free list of US cybersecurity openings with posted pay, updated daily.
 
 ## Must Read
 - [RTFM: Red Team Field Manual v2](https://amzn.to/3IZXVj2) by Ben Clark, Nick Downer 
