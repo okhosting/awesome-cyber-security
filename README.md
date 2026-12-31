@@ -348,6 +348,7 @@ A curated list of cyber security resources and tools.
 ## Certifications
 
 * [Security Certification Roadmap - Paul Jerimy Media](https://pauljerimy.com/security-certification-roadmap/)
+* [PassPlus](https://www.studypassplus.com) - Practice tests for CompTIA Security+ (SY0-701 and SY0-801), Network+ and A+. Free with no signup: one timed 90-question exam per cert, scored by domain, plus at least 25 practice questions. The full question bank is a one-time payment.
 
 ## Operational Technology (OT) and ICS Security
 
