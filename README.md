@@ -267,6 +267,7 @@ A curated list of cyber security resources and tools.
 * [QuorumProof Verify](https://github.com/Quorum-Proof/quorumproof-verify) - Zero-dependency Python CLI for offline SHA-256 and Ed25519 verification of release evidence bundles and deterministic CSV/SQL parity checks.
 * [agents-md-appsec-starter](https://github.com/cve-fix-playbook/agents-md-appsec-starter) - MIT-licensed AGENTS.md guardrails that tell AI coding agents (Claude Code, Cursor, Codex, Copilot) not to guess fixed versions or cross a major version without approval, plus an OSV-Scanner GitHub Actions workflow that fails pull requests introducing new known vulnerabilities.
 * [Mario Radar](https://github.com/SimplibotAI/mario-plugin) - MIT-licensed plugin for coding agents (Claude Code, OpenCode, Antigravity, Copilot CLI) and GitHub Action that report breaches and flaws in the online services and packages a project uses; the alert service is hosted, with a free tier.
+* [Treecreeper](https://github.com/treecreeper-dev/check) - Keeps a dated change history of public agent skills and MCP servers, with security reviews of changes, and reports when one you use has changed. The history and reviews are a hosted service; the client is MIT.
 
 ## Secure Software Development (OWASP)
 
