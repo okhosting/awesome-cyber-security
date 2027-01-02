@@ -108,6 +108,7 @@ A curated list of cyber security resources and tools.
 * [Small Business Cybersecurity Self-Assessment](https://cyberchecklists.com/security-self-assessment.html) - Free 20-question self-assessment for small businesses with an instant score, a prioritized fix list and a printable PDF. No sign-up.
 
 * [Phishing quiz](https://cv.cm/en/tests/phishing/) - Free 12-question quiz on spotting scam emails, texts, calls and look-alike links. Every answer is explained, and the page lists its sources (CISA, FTC, NCSC). Nine languages, no sign-up.
+* [Phish Analyzer Inbox Challenge](https://mrnoisyboy.github.io/phish-analyzer/#en) - Review five fictional emails and get feedback on each choice. Free, open source, in English and Russian. No account or email uploads required.
 * [NosisTech AI Governance Templates](https://github.com/nosistech/governance-templates) - Four templates that help small and mid-size companies use AI safely: an AI acceptable-use policy, an AI tool register, an AI vendor security questionnaire, and an AI incident response playbook. Each comes in Word and Excel, with a generic version and examples for three industries. Licensed CC BY 4.0.
 
 * [How to find malicious code in WordPress files and database](https://wpcarerescue.com/en/find-malicious-code-wordpress/) - Manual method for infections a signature scanner misses: WP-CLI checksum verification of core and wordpress.org plugins, recently modified PHP files, PHP files inside uploads, and the obfuscation functions (eval, base64_decode, gzinflate) worth searching for.
