@@ -80,6 +80,7 @@ A curated list of cyber security resources and tools.
 * [Breach House](https://breach.house/) - Free, open search over ransomware leaks, stealer logs, traditional breaches and leads, by company, domain or email.
 
 * [BreachDetect](https://breachdetect.net/) - Stealer-log and data breach search and monitoring for companies, including stolen session cookies. Free domain check with no signup.
+* [DarknetSearch](https://darknetsearch.com/free-tools) - Free check of an email address or a company domain against leaked data and infostealer logs. No signup for the match count.
 * [Agentic Attack Detections](https://github.com/ThreatDefence/agentic-attack-detections) - Open-source detection rules, hunting queries and indicator feeds for AI agent attack frameworks such as ARTEX, Cairn, PentAGI, HexStrike, CyberStrikeAI and Strix, in KQL, Sigma, Suricata, Zeek, YARA and STIX 2.1.
 * [Stealer Fingerprints](https://github.com/cystack/stealer-fingerprints) - Public research catalog of observed information-stealer log formats, with representative scrubbed samples, family context, recognition anchors, ATT&CK mappings, and a local matcher for exported logs.
 * [FlawDB](https://flawdb.com/) - Vulnerability database aggregating CVE, NVD, GitHub Security Advisories and OSV with CISA KEV and EPSS enrichment, package version checks, RSS feeds, a JSON API and MCP access.
